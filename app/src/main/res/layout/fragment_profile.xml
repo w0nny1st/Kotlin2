@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="@dimen/profilePadding"
+    android:gravity="center"
+    android:background="#E3F2FD">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/profile3"
+        android:textSize="@dimen/profile3TxtSize"
+        android:textStyle="bold"
+        android:textColor="#1976D2"
+        android:layout_marginBottom="@dimen/profile3MargB" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/itsProfile"
+        android:textSize="@dimen/itsProfileTxtSize"
+        android:layout_marginBottom="@dimen/itsProfileMargB" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnBack"
+        android:layout_width="@dimen/layW4"
+        android:layout_height="@dimen/layH4"
+        android:text="@string/back"
+        android:textSize="@dimen/backTxtSize"
+        android:layout_marginBottom="@dimen/backMargB"
+        app:backgroundTint="#FF9800" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnToSettings"
+        android:layout_width="@dimen/layW5"
+        android:layout_height="@dimen/layH5"
+        android:text="@string/settings3"
+        android:textSize="@dimen/settings3TxtSize"
+        app:backgroundTint="#9C27B0" />
+
+</LinearLayout>

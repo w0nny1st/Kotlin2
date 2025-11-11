@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Kotlin 2</string>
+    <string name="main_label">Главная</string>
+    <string name="profile">Профиль</string>
+    <string name="settings">Настройки</string>
+    <string name="screen">Главный экран</string>
+    <string name="profile2">Профиль</string>
+    <string name="settings2">Настройки</string>
+    <string name="profile3">Профиль</string>
+    <string name="itsProfile">Это страница профиля пользователя</string>
+    <string name="back">Назад</string>
+    <string name="settings3">Настройки</string>
+    <string name="settings4">Настройки</string>
+    <string name="SettingsForApp">Настройте ваше приложение</string>
+    <string name="back2">Назад</string>
+    <string name="ToMainScreen">На главную</string>
+</resources>
