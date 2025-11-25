@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <dimen name="layW1">0dp</dimen>
-    <dimen name="layH1">0dp</dimen>
+    <dimen name="bottom_navigation_height">56dp</dimen>
     <dimen name="frag_pad">20dp</dimen>
     <dimen name="screenTxtSize">28sp</dimen>
     <dimen name="screenMarginB">50dp</dimen>
